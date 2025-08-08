@@ -1,1 +1,5 @@
 @import "tailwindcss";
+@import "@nuxt/ui";
+
+/* Custom Classes */
+@import "./common/buttons.css";
