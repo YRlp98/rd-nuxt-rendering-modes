@@ -1,12 +1,20 @@
 <template>
-    <div class="bg-slate-100">
-        <h1>Home page</h1>
+    <div class="bg-slate-100 space-y-8">
+        <h1 class="text-green-500 font-extrabold">Home page</h1>
 
-        <UCarousel v-slot="{ item }" :items="items" :ui="{ item: 'basis-1/3' }">
+        <UCarousel class="mask-x-from-75%" v-slot="{ item }" :items="items" :ui="{ item: 'basis-1/3' }">
             <img :src="item" width="234" height="234" class="rounded-lg">
         </UCarousel>
 
-        <UButton class="btn" trailing-icon="i-lucide-arrow-right" size="md">Button</UButton>
+        <div class="text-gray-700 text-lg font-semibold w-20 h-80 wrap-anywhere border">
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit yousefroshandel1999@gmail.com.
+        </div>
+
+        <div class="text-gray-700 text-lg font-semibold w-20 h-80 wrap-break-word border">
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit yousefroshande1999@gmail.com.
+        </div>
+
+        <UButton class="btn !bg-yousef animate-bounce" trailing-icon="i-lucide-arrow-right" size="md">Button</UButton>
     </div>
 </template>
 

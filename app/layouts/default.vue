@@ -1,5 +1,5 @@
 <template>
-    <div class="bg-blue-500 flex justify-center items-center gap-2 text-white">Default Header
+    <div class="bg-blue-500 flex justify-center-safe _overflow-scroll items-center gap-2 text-white">Default Header
         <NuxtLink to="/">
             Home
         </NuxtLink>
